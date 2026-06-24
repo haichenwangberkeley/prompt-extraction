@@ -63,7 +63,13 @@ python3 extract_codex_prompts.py --topic GNN --format text
 Return every prompt from sessions where at least one prompt mentions the topic:
 
 ```bash
-python3 extract_codex_prompts.py --topic GNN --topic graph --topic-scope session
+python3 extract_codex_prompts.py \
+  --since 2026-06-01 \
+  --until 2026-06-30 \
+  --topic GNN \
+  --topic-scope session \
+  --format markdown \
+  --output gnn-june-2026-sessions.md
 ```
 
 Require all topics to match:
